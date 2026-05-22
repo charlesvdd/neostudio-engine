@@ -1,0 +1,30 @@
+{
+  "name": "neostudio-engine",
+  "version": "0.1.0",
+  "description": "NeoStudio Engine — Multi-agent dev orchestration service for NeoKube",
+  "author": "Charles Vandendriessche <chvandendriessche@neomnia.net>",
+  "license": "AGPL-3.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target bun",
+    "test": "bun test",
+    "lint": "bunx @biomejs/biome check src/",
+    "format": "bunx @biomejs/biome format --write src/"
+  },
+  "dependencies": {
+    "hono": "^4.6.0",
+    "@temporalio/client": "^1.10.0",
+    "@temporalio/worker": "^1.10.0",
+    "@temporalio/workflow": "^1.10.0",
+    "@temporalio/activity": "^1.10.0",
+    "openai": "^4.67.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.0",
+    "@types/bun": "^1.1.0"
+  }
+}
